@@ -83,8 +83,8 @@ a {
     /* Safari is inconsistent with decimal line heights, so manually round 14px * 1.87 = 26px */
     --text-base--line-height: 26px;
 
-    --top-lines-hyperlinked: 5;
-    --cta-lines: 4;
+    --top-lines-hyperlinked: 2.9;
+    --cta-lines: 2;
     --previous-event-lines: 5;
     --bottom-lines: 5;
   }
@@ -94,14 +94,11 @@ a {
 
   /* For mobile phones */
   html {
-    font-size: 10px;
-    /* Safari is inconsistent with decimal line heights, so manually round 10px * 1.87 = 19px */
-    --text-base--line-height: 19px;
+    font-size: 12px;
+    /* Safari is inconsistent with decimal line heights, so manually round 12px * 1.87 = 22px */
+    --text-base--line-height: 22px;
 
-    --top-lines-hyperlinked: 6;
-    --cta-lines: 4;
-    --previous-event-lines: 6;
-    --bottom-lines: 5;
+    --top-lines-hyperlinked: 4.25;
   }
 }
 
