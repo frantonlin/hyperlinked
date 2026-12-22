@@ -45,7 +45,8 @@ a {
 
 
   --top-lines: 5;
-  --cta-lines: 4;
+  --cta-lines: 3;
+  --info-lines: 10;
   --prev-event-pad-lines: 5;
   --bottom-lines: 5;
 
@@ -55,7 +56,7 @@ a {
   --hidden-top-lines: calc(var(--max-hidden-top-lines) + (var(--default-top-lines) - var(--top-lines)) + (var(--hl-header-lines) - var(--cta-lines)));
   --top-lines-cta: calc(var(--top-lines) + var(--hidden-top-lines) + var(--hl-header-lines));
   --top-lines-body: calc(var(--top-lines-cta) + var(--cta-lines));
-  --body-lines: calc(14 + var(--prev-event-pad-lines) + 9);
+  --body-lines: calc(var(--info-lines) + var(--prev-event-pad-lines) + 10);
   --min-lines: calc(var(--top-lines) + var(--hl-header-lines) + var(--cta-lines) + var(--body-lines) + var(--bottom-lines));
 
   --font-hyperlinked: "Inter Tight", sans-serif;
